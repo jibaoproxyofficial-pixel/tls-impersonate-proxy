@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tls-impersonate-proxy"
+version = "0.1.0"
+description = "Fetch URLs with a browser-matched TLS/JA3 fingerprint (via curl_cffi) through rotating authenticated proxies, with automatic anti-bot block detection and retry."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "JiBao Proxy", email = "support@jibaoproxy.com" }]
+keywords = ["ja3", "tls-fingerprint", "curl-cffi", "impersonate", "anti-bot", "web-scraping", "cloudflare", "datadome", "proxy", "rotating-proxy", "bot-detection"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Security",
+]
+dependencies = ["curl_cffi>=0.7"]
+
+[project.scripts]
+tls-fetch = "tls_impersonate_proxy.cli:main"
+
+[project.urls]
+Homepage = "https://jibaoproxy.com"
+"JA3 web tool" = "https://check.jibaoproxy.com"
+Source = "https://github.com/jibaoproxyofficial-pixel/tls-impersonate-proxy"
+
+[tool.setuptools]
+packages = ["tls_impersonate_proxy"]
